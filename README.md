@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# QRLibre - Generador de Código QR Gratis
 
-## Getting Started
+Un generador de códigos QR profesional, estático, sin caducidad y completamente gratuito. Construido con Next.js, TypeScript y TailwindCSS.
 
-First, run the development server:
+![QRLibre Preview](./public/preview-qrlibre.png) *(Puedes añadir una captura aquí en el futuro)*
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🎯 Características Principales
+- **Generador Universal:** Crea códigos QR estáticos para URLs, Texto libre, WiFi y WhatsApp.
+- **Sin Caducidad:** Los códigos son estáticos y nunca dejan de funcionar.
+- **Privacidad First:** No usamos redirecciones, no almacenamos datos y no requerimos registro.
+- **Alta Calidad:** Descargas disponibles en formato PNG o SVG (vectorial).
+- **Personalizable:** Cambia el color del QR y el color de fondo en tiempo real.
+- **Modo Oscuro:** Soporte nativo para light/dark mode.
+- **Internacionalización:** Preparado para múltiples idiomas (Español/Inglés).
+- **Optimizado para SEO:** Contenido educativo rico y estructura de páginas semántica.
+- **Monetización Preparada:** Espacios (AdBanners) listos para integrar Google AdSense.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠 Tecnologías Utilizadas
+- **Framework:** Next.js 15 (App Router)
+- **Lenguaje:** TypeScript
+- **Estilos:** TailwindCSS 4
+- **Generación QR:** `qrcode` (npm)
+- **Iconos:** `lucide-react`
+- **Temas:** `next-themes`
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🚀 Guía de Instalación y Uso Local
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Sigue estos pasos para correr el proyecto en tu entorno local:
 
-## Learn More
+1. **Instalar dependencias:**
+   ```bash
+   npm install
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. **Levantar el servidor de desarrollo:**
+   ```bash
+   npm run dev
+   ```
+   *El sitio estará disponible en [http://localhost:3000](http://localhost:3000)*
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. **Construir para Producción (Build):**
+   ```bash
+   npm run build
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+4. **Probar la versión de Producción localmente:**
+   ```bash
+   npm run start
+   ```
 
-## Deploy on Vercel
+## 🌍 Despliegue (Deploy)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+QRLibre está optimizado para ser desplegado fácilmente en plataformas modernas. 
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### En Vercel (Recomendado)
+Vercel es la plataforma nativa para aplicaciones Next.js.
+1. Sube este repositorio a GitHub.
+2. Inicia sesión en [Vercel](https://vercel.com/) y haz clic en "Add New Project".
+3. Importa el repositorio de QRLibre.
+4. El framework preset (Next.js) y los comandos de build se detectarán automáticamente.
+5. Haz clic en "Deploy". 
+
+### En Render (Modo Gratuito)
+1. Sube este repositorio a GitHub.
+2. Crea un nuevo "Web Service" en [Render](https://render.com/).
+3. Conecta tu cuenta de GitHub y selecciona el repositorio de QRLibre.
+4. Configuración:
+   - Environment: `Node`
+   - Build Command: `npm install && npm run build`
+   - Start Command: `npm run start`
+5. Haz clic en "Create Web Service".
+
+## 💰 Activación de Anuncios (AdSense)
+Los espacios para anuncios ya están diseñados en los componentes `<AdBanner />`.
+Para activar los anuncios reales en producción:
+1. Dirígete a `src/components/ads/AdBanner.tsx`.
+2. Sustituye el rectángulo gris de previsualización por el código/script proporcionado por tu cuenta de Google AdSense o red de anuncios elegida.
+
+## 🤝 Contribución
+Si deseas añadir nuevos tipos de códigos QR (Instagram, Maps, vCard, etc.), puedes hacerlo expandiendo el tipo `QRType` en `src/lib/qr-utils.ts` y añadiendo las interfaces correspondientes en `src/components/qr/QRForm.tsx`.

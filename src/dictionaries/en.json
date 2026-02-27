@@ -1,0 +1,37 @@
+{
+    "common": {
+        "title": "QRLibre - Free QR Code Generator",
+        "description": "Completely free QR code generator, no registration, no expiry. Create static QR codes for URLs, Text, WiFi and WhatsApp fast.",
+        "downloadPNG": "Download PNG",
+        "downloadSVG": "Download SVG",
+        "copyImage": "Copy Image",
+        "clear": "Clear form",
+        "generate": "Generate QR",
+        "staticWarning": "QR codes generated here are static and never expire.",
+        "preview": "Preview",
+        "footerText": "© 2026 QRLibre. All rights reserved. We do not store your data.",
+        "privacy": "Privacy",
+        "terms": "Terms"
+    },
+    "nav": {
+        "home": "Home",
+        "whatsapp": "WhatsApp QR"
+    },
+    "form": {
+        "url": "Link (URL)",
+        "text": "Free Text",
+        "wifi": "WiFi",
+        "whatsapp": "WhatsApp"
+    },
+    "fields": {
+        "urlPlaceholder": "https://example.com",
+        "textPlaceholder": "Type your message here...",
+        "wifiSsid": "Network Name (SSID)",
+        "wifiPassword": "Password",
+        "wifiEncryption": "Security Type",
+        "waPhone": "WhatsApp number with country code (Ex: +1...)",
+        "waMessage": "Default message (Optional)",
+        "colorBg": "Background Color",
+        "colorFg": "QR Color"
+    }
+}

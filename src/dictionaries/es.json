@@ -1,0 +1,37 @@
+{
+  "common": {
+    "title": "QRLibre - Generador de Código QR Gratis",
+    "description": "Generador de códigos QR completamente gratuito, sin registro, sin caducidad. Crea códigos QR estáticos para URLs, Texto, WiFi y WhatsApp rápidamente.",
+    "downloadPNG": "Descargar PNG",
+    "downloadSVG": "Descargar SVG",
+    "copyImage": "Copiar Imagen",
+    "clear": "Limpiar formulario",
+    "generate": "Generar QR",
+    "staticWarning": "Los códigos QR generados aquí son estáticos y nunca caducan.",
+    "preview": "Vista Previa",
+    "footerText": "© 2026 QRLibre. Todos los derechos reservados. No almacenamos datos.",
+    "privacy": "Privacidad",
+    "terms": "Términos"
+  },
+  "nav": {
+    "home": "Inicio",
+    "whatsapp": "QR WhatsApp"
+  },
+  "form": {
+    "url": "Enlace (URL)",
+    "text": "Texto Libre",
+    "wifi": "WiFi",
+    "whatsapp": "WhatsApp"
+  },
+  "fields": {
+    "urlPlaceholder": "https://ejemplo.com",
+    "textPlaceholder": "Escribe tu mensaje aquí...",
+    "wifiSsid": "Nombre de la Red (SSID)",
+    "wifiPassword": "Contraseña",
+    "wifiEncryption": "Tipo de Seguridad",
+    "waPhone": "Número de WhatsApp con código de país (Ej: +34...)",
+    "waMessage": "Mensaje predeterminado (Opcional)",
+    "colorBg": "Color de Fondo",
+    "colorFg": "Color del QR"
+  }
+}
